@@ -1,0 +1,116 @@
+/* ==========================================================================
+   tokens.css - every colour, size and timing used by the site.
+   Light is the default; dark is applied with [data-theme="dark"] on <html>.
+   The model accent is applied with [data-model="..."] on <html>.
+   No raw colours should appear outside this file (except inside SVG art).
+   ========================================================================== */
+
+/* Registered so the accent can TWEEN between models and themes (Chromium,
+   Safari, Firefox 128+). Older browsers simply switch instantly. */
+@property --accent      { syntax: "<color>"; inherits: true; initial-value: #d9546b; }
+@property --accent-text { syntax: "<color>"; inherits: true; initial-value: #b3304a; }
+
+:root {
+  color-scheme: light;
+  transition: --accent 0.6s var(--ease-soft), --accent-text 0.6s var(--ease-soft);
+
+  /* ---- surfaces and text (light) ---- */
+  --bg: #f6f5f2;
+  --bg-elev: #ffffff;
+  --bg-sunk: #ecebe6;
+  --fg: #111214;
+  --fg-muted: #5b5f66;        /* 5.8:1 on --bg */
+  --line: rgba(17, 18, 20, 0.12);
+  --line-strong: rgba(17, 18, 20, 0.28);
+  --shadow: 0 1px 2px rgba(17, 18, 20, 0.06), 0 12px 32px -12px rgba(17, 18, 20, 0.22);
+  --shadow-lg: 0 2px 4px rgba(17, 18, 20, 0.06), 0 30px 60px -24px rgba(17, 18, 20, 0.35);
+  --glow-alpha: 0.28;
+  --image-shadow: drop-shadow(0 28px 28px rgba(17, 18, 20, 0.25));
+  --header-bg: color-mix(in srgb, var(--bg) 78%, transparent);
+  --scrim: rgba(17, 18, 20, 0.55);
+
+  /* ---- model accent (defaults = Series 11) ---- */
+  --accent: #d9546b;          /* fills, glows, rings */
+  --accent-text: #b3304a;     /* accent used as text, 5.4:1 on --bg */
+  --accent-soft: color-mix(in srgb, var(--accent) 16%, transparent);
+
+  /* ---- typography: system stack, no external requests ---- */
+  --font: ui-sans-serif, -apple-system, BlinkMacSystemFont, "SF Pro Display",
+          "Segoe UI Variable Display", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --fs-hero: clamp(2.6rem, 1.1rem + 6.4vw, 6.25rem);
+  --fs-h2: clamp(1.95rem, 1.15rem + 3.2vw, 3.6rem);
+  --fs-h3: clamp(1.3rem, 1.08rem + 0.9vw, 1.75rem);
+  --fs-lead: clamp(1.05rem, 0.98rem + 0.4vw, 1.35rem);
+  --fs-body: clamp(1rem, 0.96rem + 0.18vw, 1.0625rem);
+  --fs-small: 0.875rem;
+  --fs-eyebrow: 0.78rem;
+
+  /* ---- spacing and layout ---- */
+  --gutter: clamp(16px, 5vw, 56px);
+  --maxw: 1240px;
+  --section-y: clamp(72px, 11vw, 160px);
+  --header-h: 64px;
+  --radius: 22px;
+  --radius-sm: 12px;
+  --tap: 44px;               /* minimum touch target */
+
+  /* ---- photo fit: 'contain' suits transparent cut-outs, 'cover' suits full-frame photos ---- */
+  --fit-cutout: contain;
+  --fit-photo: cover;
+
+  /* ---- motion ---- */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-soft: cubic-bezier(0.4, 0, 0.2, 1);
+  --dur-1: 180ms;
+  --dur-2: 320ms;
+  --dur-3: 700ms;
+}
+
+/* ---- dark theme ---- */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0b0c0e;
+  --bg-elev: #16181c;
+  --bg-sunk: #101215;
+  --fg: #f4f4f2;
+  --fg-muted: #9ea3ab;        /* 7.9:1 on --bg */
+  --line: rgba(255, 255, 255, 0.12);
+  --line-strong: rgba(255, 255, 255, 0.3);
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.5), 0 14px 36px -12px rgba(0, 0, 0, 0.7);
+  --shadow-lg: 0 2px 4px rgba(0, 0, 0, 0.5), 0 34px 70px -24px rgba(0, 0, 0, 0.85);
+  --glow-alpha: 0.42;
+  --image-shadow: drop-shadow(0 0 40px color-mix(in srgb, var(--accent) 26%, transparent));
+  --scrim: rgba(0, 0, 0, 0.72);
+}
+
+/* ---- per-model accents (light) ---- */
+:root[data-model="series11"] { --accent: #d9546b; --accent-text: #b3304a; }
+:root[data-model="ultra3"]   { --accent: #ff6a1a; --accent-text: #a63c00; }
+:root[data-model="se3"]      { --accent: #12b5a6; --accent-text: #096a60; }
+
+/* ---- per-model accents (dark): brighter text variants ---- */
+:root[data-theme="dark"][data-model="series11"] { --accent: #ff6f88; --accent-text: #ff8da1; }
+:root[data-theme="dark"][data-model="ultra3"]   { --accent: #ff7a2e; --accent-text: #ff9b5c; }
+:root[data-theme="dark"][data-model="se3"]      { --accent: #2fd0c0; --accent-text: #4fe0d2; }
+
+/* Fixed per-model colours (chip dots, mock watch case, placeholder art). */
+:root {
+  --m-series11: #d9546b;
+  --m-ultra3: #ff6a1a;
+  --m-se3: #12b5a6;
+}
+
+/* The mock watch screen is a real display: it is black in both themes. */
+:root {
+  --screen-bg: #000;
+  --screen-fg: #fff;
+  --screen-dim: #8b8f98;
+  --ring-move: var(--accent);
+  --ring-exercise: #a4e23c;
+  --ring-stand: #35d0f2;
+}
+
+/* Reduced motion: shorten everything. Individual effects also check this in JS. */
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur-1: 1ms; --dur-2: 1ms; --dur-3: 1ms; }
+}

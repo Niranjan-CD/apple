@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600"><defs>
+  <linearGradient id="casel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3ecde"/><stop offset="1" stop-color="#bbb29d"/></linearGradient>
+  <linearGradient id="bandl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0b6f66"/><stop offset=".5" stop-color="#12b5a6"/><stop offset="1" stop-color="#0b6f66"/></linearGradient>
+  <linearGradient id="fadeTl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".55" stop-color="#fff"/></linearGradient>
+  <linearGradient id="fadeBl" x1="0" y1="0" x2="0" y2="1"><stop offset=".45" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <mask id="mTl"><rect width="100%" height="100%" fill="url(#fadeTl)"/></mask>
+  <mask id="mBl"><rect width="100%" height="100%" fill="url(#fadeBl)"/></mask>
+  <linearGradient id="glassl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="bgl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b2e35"/><stop offset="1" stop-color="#12b5a6" stop-opacity=".75"/></linearGradient><linearGradient id="arm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9a48a"/><stop offset="1" stop-color="#8d6a55"/></linearGradient></defs><rect width="900" height="600" fill="url(#bgl)"/>
+<circle cx="720" cy="140" r="170" fill="#fff" opacity=".10"/>
+<g transform="rotate(-14 450 330)"><rect x="-80" y="250" width="1060" height="170" rx="85" fill="url(#arm)"/></g>
+<g transform="translate(450 330) rotate(-14) scale(.52) translate(-450 -330)">
+<g ><rect x="350.0" y="120.0" width="200" height="40" rx="40" fill="url(#bandl)"/></g>
+<g ><rect x="350.0" y="500.0" width="200" height="40" rx="40" fill="url(#bandl)"/></g>
+<rect x="616.0" y="237.6" width="25.5" height="71.4" rx="10" fill="#bbb29d"/>
+<rect x="616.0" y="346.8" width="17.0" height="100.8" rx="9" fill="#bbb29d"/>
+<rect x="280.0" y="120.0" width="340" height="420" rx="100" fill="url(#casel)"/>
+<rect x="283.0" y="123.0" width="334" height="414" rx="97" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="2"/>
+<rect x="305.5" y="145.5" width="289.0" height="369.0" rx="74.5" fill="#000"/>
+<rect x="305.5" y="145.5" width="289.0" height="369.0" rx="74.5" fill="url(#glassl)"/>
+<text x="450" y="265.4" text-anchor="middle" font-family="-apple-system,'Segoe UI',Arial,sans-serif" font-size="20.28" font-weight="600" fill="#8b8f98" letter-spacing="2">TUE 30</text>
+<text x="450" y="335.6" text-anchor="middle" font-family="-apple-system,'Segoe UI',Arial,sans-serif" font-size="81.12" font-weight="700" fill="#fff" letter-spacing="-4">10:09</text>
+<circle cx="384.48" cy="405.8" r="23.400000000000002" fill="none" stroke="#ff375f" stroke-opacity=".25" stroke-width="7.0200000000000005"/>
+<circle cx="384.48" cy="405.8" r="23.400000000000002" fill="none" stroke="#ff375f" stroke-width="7.0200000000000005" stroke-linecap="round" stroke-dasharray="117.6 147.0" transform="rotate(-90 384.48 405.8)"/>
+<circle cx="450.0" cy="405.8" r="23.400000000000002" fill="none" stroke="#a4e23c" stroke-opacity=".25" stroke-width="7.0200000000000005"/>
+<circle cx="450.0" cy="405.8" r="23.400000000000002" fill="none" stroke="#a4e23c" stroke-width="7.0200000000000005" stroke-linecap="round" stroke-dasharray="88.2 147.0" transform="rotate(-90 450.0 405.8)"/>
+<circle cx="515.52" cy="405.8" r="23.400000000000002" fill="none" stroke="#35d0f2" stroke-opacity=".25" stroke-width="7.0200000000000005"/>
+<circle cx="515.52" cy="405.8" r="23.400000000000002" fill="none" stroke="#35d0f2" stroke-width="7.0200000000000005" stroke-linecap="round" stroke-dasharray="132.3 147.0" transform="rotate(-90 515.52 405.8)"/>
+</g><text x="450" y="575" text-anchor="middle" font-family="-apple-system,'Segoe UI',Arial,sans-serif" font-size="24" font-weight="600" fill="#fff" opacity=".85" letter-spacing="1.5">REPLACE: se3/lifestyle</text></svg>

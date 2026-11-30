@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-model="series11" class="no-transition">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Apple Watch | The day, at a glance</title>
+  <meta name="description" content="Explore Apple Watch Series 11, Ultra 3 and SE 3: health, fitness and connection on your wrist. A hackathon concept page.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f6f5f2">
+  <meta property="og:title" content="Apple Watch | The day, at a glance">
+  <meta property="og:description" content="A hackathon concept product page for Apple Watch.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- Runs before first paint: picks the theme + model so there is no flash. -->
+  <script>
+    (function () {
+      var d = document.documentElement, theme = null, model = null;
+      d.className += ' js';
+      try { theme = localStorage.getItem('kw-theme'); model = localStorage.getItem('kw-model'); } catch (e) {}
+      if (theme !== 'light' && theme !== 'dark') {
+        theme = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      d.setAttribute('data-theme', theme);
+      if (model === 'series11' || model === 'ultra3' || model === 'se3') d.setAttribute('data-model', model);
+      var m = document.querySelector('meta[name="theme-color"]');
+      if (m) m.setAttribute('content', theme === 'dark' ? '#0b0c0e' : '#f6f5f2');
+    })();
+  </script>
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ================================ HEADER ================================ -->
+  <header class="site-header" id="site-header">
+    <div class="container bar">
+      <a class="brand" href="#top" aria-label="Apple Watch, back to top">
+        <span class="brand-mark" aria-hidden="true"></span>Apple Watch
+      </a>
+
+      <nav class="nav" id="site-nav" aria-label="Primary">
+        <a href="#features" data-spy="features">Features</a>
+        <a href="#compare" data-spy="compare">Compare</a>
+        <a href="#gallery" data-spy="gallery">Gallery</a>
+        <a href="#reviews" data-spy="reviews">Reviews</a>
+        <a href="#buy" data-spy="buy">Buy</a>
+      </nav>
+
+      <div class="bar-actions">
+        <button class="icon-btn" type="button" data-theme-toggle aria-label="Dark theme" aria-pressed="false"></button>
+        <a class="icon-btn" href="#buy" id="bag-link" aria-label="Bag, 0 items">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="bag-count" id="bag-count" aria-hidden="true">0</span>
+        </a>
+        <button class="icon-btn menu-btn" type="button" id="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><span class="bars"></span></button>
+      </div>
+    </div>
+    <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+  </header>
+
+  <main id="main">
+    <!-- ================================ HERO ================================ -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal">Apple Watch &middot; <span data-bind="short">Series 11</span></p>
+          <h1 id="hero-title" class="reveal" style="--i:1">The day, <em>at a glance.</em></h1>
+          <p class="lead reveal" style="--i:2">Health, fitness and the people who matter, on one quiet, brilliant display that never asks for more than a glance.</p>
+          <div class="hero-cta reveal" style="--i:3">
+            <a class="btn btn-primary magnetic" href="#buy">Buy <span data-bind="short">Series 11</span>
+              <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="#features">Explore</a>
+          </div>
+          <p class="hero-model reveal" style="--i:4">
+            <strong data-bind="name">Apple Watch Series 11</strong>
+            <span class="sep" aria-hidden="true">/</span>
+            <span data-bind="tagline">The everyday all-rounder</span>
+            <span class="sep" aria-hidden="true">/</span>
+            <span data-bind="priceText">Pricing soon</span>
+          </p>
+        </div>
+
+        <div class="hero-stage reveal" style="--i:2" id="hero-stage">
+          <div class="hero-glow" aria-hidden="true"></div>
+          <div class="hero-float">
+            <div class="hero-media" id="hero-media">
+              <img class="hero-img" id="hero-img" width="800" height="1000" fetchpriority="high" decoding="async"
+                   alt="Apple Watch Series 11, front view"
+                   src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+            </div>
+          </div>
+          <div class="chips" role="radiogroup" aria-label="Choose a model" id="hero-chips"></div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#features" aria-label="Scroll to features"></a>
+    </section>
+
+    <!-- ============================== FEATURES ============================== -->
+    <section class="section features" id="features" aria-labelledby="features-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Features</span>
+          <h2 id="features-title">Built around your day.</h2>
+          <p>Four things Apple Watch does so quietly you will forget how much it is doing. Scroll to see each one live.</p>
+        </div>
+
+        <div class="features-grid">
+          <div class="stage-wrap">
+            <div class="stage" id="stage" data-step="0" aria-hidden="true">
+              <div class="stage-glow"></div>
+              <div class="wmock">
+                <span class="wmock-band top"></span><span class="wmock-band bot"></span>
+                <div class="wmock-case">
+                  <span class="wmock-crown"></span><span class="wmock-side"></span>
+                  <div class="wmock-screen">
+
+                    <!-- 0 Heart -->
+                    <svg class="scr scr-0" viewBox="0 0 200 240" focusable="false">
+                      <text class="dim" x="18" y="30" font-size="13" font-weight="600">Heart rate</text>
+                      <text x="18" y="88" font-size="58" font-weight="700" letter-spacing="-2">72</text>
+                      <text class="accent" x="96" y="88" font-size="16" font-weight="700">BPM</text>
+                      <path class="heart" d="M162 34c-5-9-19-9-23 0-4 9 7 18 23 28 16-10 27-19 23-28-4-9-18-9-23 0Z" transform="translate(-24 -6)"/>
+                      <text class="dim" x="18" y="118" font-size="12">Resting &middot; 58 BPM</text>
+                      <path class="ecg" d="M10 190h42l10-22 14 52 14-70 12 40h88"/>
+                      <text class="dim" x="18" y="228" font-size="11">Now</text>
+                    </svg>
+
+                    <!-- 1 Rings -->
+                    <svg class="scr scr-1" viewBox="0 0 200 240" focusable="false">
+                      <text class="dim" x="18" y="30" font-size="13" font-weight="600">Activity</text>
+                      <circle class="ring ring-move ring-bg" cx="100" cy="118" r="68"/>
+                      <circle class="ring ring-exercise ring-bg" cx="100" cy="118" r="50"/>
+                      <circle class="ring ring-stand ring-bg" cx="100" cy="118" r="32"/>
+                      <circle class="ring ring-move ring-fill" cx="100" cy="118" r="68"/>
+                      <circle class="ring ring-exercise ring-fill" cx="100" cy="118" r="50"/>
+                      <circle class="ring ring-stand ring-fill" cx="100" cy="118" r="32"/>
+                      <text x="18" y="218" font-size="14" font-weight="700">412<tspan class="dim" font-weight="500" font-size="12"> / 500 kcal</tspan></text>
+                    </svg>
+
+                    <!-- 2 Message -->
+                    <svg class="scr scr-2" viewBox="0 0 200 240" focusable="false">
+                      <text class="dim" x="18" y="30" font-size="13" font-weight="600">Messages</text>
+                      <g class="msg">
+                        <rect x="14" y="48" width="172" height="84" rx="22" fill="#1d1f24"/>
+                        <circle cx="38" cy="74" r="14" fill="var(--accent)"/>
+                        <text x="38" y="79" font-size="14" font-weight="700" text-anchor="middle" style="fill:#000">M</text>
+                        <text x="60" y="72" font-size="12" font-weight="700">Maya</text>
+                        <text class="dim" x="60" y="87" font-size="10">now</text>
+                        <text x="26" y="110" font-size="12">Running 5 min late.</text>
+                        <text x="26" y="125" font-size="12">Order me a flat white?</text>
+                      </g>
+                      <g class="msg msg-2">
+                        <rect x="14" y="146" width="82" height="40" rx="20" fill="var(--accent)"/>
+                        <text x="55" y="171" font-size="13" font-weight="700" text-anchor="middle" style="fill:#000">On it</text>
+                        <rect x="104" y="146" width="82" height="40" rx="20" fill="#2a2d33"/>
+                        <text x="145" y="171" font-size="13" font-weight="700" text-anchor="middle">Later</text>
+                      </g>
+                    </svg>
+
+                    <!-- 3 Safety -->
+                    <svg class="scr scr-3" viewBox="0 0 200 240" focusable="false">
+                      <circle cx="100" cy="82" r="47" fill="none" stroke="#ff453a" stroke-opacity=".22" stroke-width="7"/>
+                      <circle class="sos-ring" cx="100" cy="82" r="47"/>
+                      <text x="100" y="94" font-size="32" font-weight="800" text-anchor="middle" style="fill:#ff453a">SOS</text>
+                      <text x="100" y="156" font-size="14" font-weight="700" text-anchor="middle">Fall detected</text>
+                      <text class="dim" x="100" y="173" font-size="11" text-anchor="middle">Are you OK?</text>
+                      <rect x="22" y="188" width="156" height="34" rx="17" fill="#2a2d33"/>
+                      <text x="100" y="210" font-size="13" font-weight="700" text-anchor="middle">I'm OK</text>
+                    </svg>
+
+                  </div>
+                </div>
+              </div>
+              <div class="stage-dots"><i></i><i></i><i></i><i></i></div>
+            </div>
+          </div>
+
+          <ol class="steps" id="steps">
+            <li class="feature-step is-active" data-step="0">
+              <span class="step-num">01 &mdash; HEALTH</span>
+              <h3>Listen to your heart.</h3>
+              <p>A steady read on your heart rhythm, sleep and recovery, right on your wrist. It tells you when something is worth a second look.</p>
+              <ul class="step-points"><li>ECG and heart rate, any time</li><li>Sleep score every morning</li><li>Gentle alerts for irregular rhythms</li></ul>
+            </li>
+            <li class="feature-step" data-step="1">
+              <span class="step-num">02 &mdash; FITNESS</span>
+              <h3>Close your rings.</h3>
+              <p>Three rings turn a whole day of movement into one simple goal. Every workout, walk and stair counts toward it.</p>
+              <ul class="step-points"><li>Auto-detects workouts as you start</li><li>Pace, power and heart-rate zones</li><li>Friendly nudges, never nagging</li></ul>
+            </li>
+            <li class="feature-step" data-step="2">
+              <span class="step-num">03 &mdash; CONNECTED</span>
+              <h3>Reply without reaching.</h3>
+              <p>Messages, calls and maps arrive as a tap on the wrist. Answer in one move and keep your hands, and your eyes, in the moment.</p>
+              <ul class="step-points"><li>Quick replies and dictation</li><li>Calls, even without your phone</li><li>Turn-by-turn directions by touch</li></ul>
+            </li>
+            <li class="feature-step" data-step="3">
+              <span class="step-num">04 &mdash; SAFETY</span>
+              <h3>Help, when it counts.</h3>
+              <p>If you take a hard fall and do not respond, your watch can call for help and tell your emergency contacts where you are.</p>
+              <ul class="step-points"><li>Fall and crash detection</li><li>Emergency SOS in two presses</li><li>Location shared with contacts</li></ul>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== COMPARE =============================== -->
+    <section class="section" id="compare" aria-labelledby="compare-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Compare</span>
+          <h2 id="compare-title">Choose your watch.</h2>
+          <p>Three watches, one idea. Pick one and the whole page follows you.</p>
+        </div>
+
+        <div class="statbar reveal" id="statbar">
+          <div><div class="stat-num"><span data-count="battery">0</span><small>hrs</small></div><div class="stat-label">Battery life</div></div>
+          <div><div class="stat-num"><span data-count="water">0</span><small>m</small></div><div class="stat-label">Water resistance</div></div>
+          <div><div class="stat-num"><span data-count="nits">0</span><small>nits</small></div><div class="stat-label">Peak brightness</div></div>
+        </div>
+
+        <div class="cards" id="cards" role="radiogroup" aria-label="Select a model to compare"></div>
+
+        <div class="spec-wrap reveal" id="specs">
+          <h3 class="spec-title">Specifications</h3>
+          <table class="spec-table" id="spec-table"></table>
+        </div>
+        <noscript><p>Specifications need JavaScript to display.</p></noscript>
+      </div>
+    </section>
+
+    <!-- ============================== GALLERY =============================== -->
+    <section class="section" id="gallery" aria-labelledby="gallery-title" style="padding-top:0">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Gallery</span>
+          <h2 id="gallery-title">Every angle, up close.</h2>
+          <p>Tap any photo to look closer. The gallery shows the watch you picked.</p>
+          <span class="gallery-hint" aria-hidden="true">Swipe to browse &rarr;</span>
+        </div>
+        <div class="gallery-grid" id="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- ============================== REVIEWS =============================== -->
+    <section class="section" id="reviews" aria-labelledby="reviews-title" style="padding-top:0">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Reviews</span>
+          <h2 id="reviews-title">Worn all day, noticed rarely.</h2>
+          <span class="reviews-note">Sample reviews &mdash; placeholder copy for this concept page</span>
+        </div>
+        <div class="reviews" id="reviews-list"></div>
+      </div>
+    </section>
+
+    <!-- ================================ BUY ================================= -->
+    <section class="section buy" id="buy" aria-labelledby="buy-title">
+      <div class="container buy-grid">
+        <div class="buy-visual reveal">
+          <div class="hero-glow" aria-hidden="true"></div>
+          <img id="buy-img" width="800" height="1000" loading="lazy" decoding="async" alt="Apple Watch, selected model"
+               src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+        </div>
+
+        <form class="buy-form reveal" id="buy-form" novalidate>
+          <h2 id="buy-title">Make it yours.</h2>
+
+          <fieldset>
+            <legend><span>1</span>Choose your model</legend>
+            <div class="buy-models" id="buy-models" role="radiogroup" aria-label="Model"></div>
+          </fieldset>
+
+          <fieldset>
+            <legend><span>2</span>Choose your size</legend>
+            <div class="segmented" id="buy-sizes" role="radiogroup" aria-label="Case size"></div>
+          </fieldset>
+
+          <div class="buy-total" aria-live="polite">
+            <strong id="buy-summary">Apple Watch Series 11 &middot; 42 mm</strong>
+            <span id="buy-price">Pricing soon</span>
+          </div>
+
+          <button class="btn btn-primary btn-bag" type="submit" id="add-btn">
+            <span class="btn-label">Add to bag</span>
+            <span class="btn-tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </button>
+          <p class="fineprint">Concept page: no payment is taken and nothing is purchased.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================================ FOOTER ================================ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="foot-grid">
+        <div>
+          <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span>Apple Watch</a>
+          <p class="lead" style="margin-top:12px;font-size:1rem">The day, at a glance.</p>
+        </div>
+        <nav class="foot-links" aria-label="Footer">
+          <a href="#features">Features</a><a href="#compare">Compare</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#buy">Buy</a>
+        </nav>
+        <div class="foot-theme"><span>Theme</span><button class="icon-btn" type="button" data-theme-toggle aria-label="Dark theme" aria-pressed="false"></button></div>
+      </div>
+      <p class="legal">
+        Hackathon concept page built by <strong>Team [Your Team Name]</strong>. Apple Watch is a trademark of Apple Inc.
+        This page is not affiliated with, endorsed or sponsored by Apple Inc. Product photos are our own;
+        specifications are illustrative. Sample reviews are placeholder copy.
+      </p>
+    </div>
+  </footer>
+
+  <!-- sticky buy bar (phones and tablets) -->
+  <div class="buybar" id="buybar" aria-hidden="true">
+    <div class="buybar-info"><strong data-bind="name">Apple Watch Series 11</strong><span data-bind="priceText">Pricing soon</span></div>
+    <a class="btn btn-primary" href="#buy" tabindex="-1">Buy</a>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+    <figure class="lb-figure" id="lb-figure">
+      <div class="lb-frame"><img id="lb-img" alt="" width="800" height="1000"></div>
+      <figcaption class="lb-caption" id="lb-caption"></figcaption>
+    </figure>
+    <button class="lb-btn lb-close" type="button" id="lb-close" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <button class="lb-btn lb-prev" type="button" id="lb-prev" aria-label="Previous photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button class="lb-btn lb-next" type="button" id="lb-next" aria-label="Next photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+  </dialog>
+
+  <!-- classic scripts (no modules) so the page also opens by double-click -->
+  <script src="js/data.js" defer></script>
+  <script src="js/state.js" defer></script>
+  <script src="js/theme.js" defer></script>
+  <script src="js/render.js" defer></script>
+  <script src="js/motion.js" defer></script>
+  <script src="js/gallery.js" defer></script>
+  <script src="js/buy.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

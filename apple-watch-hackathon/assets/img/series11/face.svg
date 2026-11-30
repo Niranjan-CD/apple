@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800"><defs>
+  <linearGradient id="casef" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ecd0c7"/><stop offset="1" stop-color="#b58a80"/></linearGradient>
+  <linearGradient id="bandf" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8e2a3d"/><stop offset=".5" stop-color="#d9546b"/><stop offset="1" stop-color="#8e2a3d"/></linearGradient>
+  <linearGradient id="fadeTf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".55" stop-color="#fff"/></linearGradient>
+  <linearGradient id="fadeBf" x1="0" y1="0" x2="0" y2="1"><stop offset=".45" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <mask id="mTf"><rect width="100%" height="100%" fill="url(#fadeTf)"/></mask>
+  <mask id="mBf"><rect width="100%" height="100%" fill="url(#fadeBf)"/></mask>
+  <linearGradient id="glassf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs><g mask="url(#mTf)"><rect x="270.0" y="-130.0" width="260" height="300" rx="40" fill="url(#bandf)"/></g>
+<g mask="url(#mBf)"><rect x="270.0" y="630.0" width="260" height="300" rx="40" fill="url(#bandf)"/></g>
+<rect x="616.0" y="281.2" width="33.0" height="91.80000000000001" rx="10" fill="#b58a80"/>
+<rect x="616.0" y="421.6" width="22.0" height="129.6" rx="9" fill="#b58a80"/>
+<rect x="180.0" y="130.0" width="440" height="540" rx="114" fill="url(#casef)"/>
+<rect x="183.0" y="133.0" width="434" height="534" rx="111" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="2"/>
+<rect x="213.0" y="163.0" width="374.0" height="474.0" rx="81.0" fill="#000"/>
+<rect x="213.0" y="163.0" width="374.0" height="474.0" rx="81.0" fill="url(#glassf)"/>
+<text x="400" y="320.0" text-anchor="middle" font-family="-apple-system,'Segoe UI',Arial,sans-serif" font-size="26.0" font-weight="600" fill="#8b8f98" letter-spacing="2">TUE 30</text>
+<text x="400" y="410.0" text-anchor="middle" font-family="-apple-system,'Segoe UI',Arial,sans-serif" font-size="104.0" font-weight="700" fill="#fff" letter-spacing="-4">10:09</text>
+<circle cx="316.0" cy="500.0" r="30.0" fill="none" stroke="#ff375f" stroke-opacity=".25" stroke-width="9.0"/>
+<circle cx="316.0" cy="500.0" r="30.0" fill="none" stroke="#ff375f" stroke-width="9.0" stroke-linecap="round" stroke-dasharray="150.8 188.5" transform="rotate(-90 316.0 500.0)"/>
+<circle cx="400.0" cy="500.0" r="30.0" fill="none" stroke="#a4e23c" stroke-opacity=".25" stroke-width="9.0"/>
+<circle cx="400.0" cy="500.0" r="30.0" fill="none" stroke="#a4e23c" stroke-width="9.0" stroke-linecap="round" stroke-dasharray="113.1 188.5" transform="rotate(-90 400.0 500.0)"/>
+<circle cx="484.0" cy="500.0" r="30.0" fill="none" stroke="#35d0f2" stroke-opacity=".25" stroke-width="9.0"/>
+<circle cx="484.0" cy="500.0" r="30.0" fill="none" stroke="#35d0f2" stroke-width="9.0" stroke-linecap="round" stroke-dasharray="169.6 188.5" transform="rotate(-90 484.0 500.0)"/><text x="400" y="780" text-anchor="middle" font-family="-apple-system,'Segoe UI',Arial,sans-serif" font-size="24" font-weight="600" fill="#8a8f98" opacity=".85" letter-spacing="1.5">REPLACE: series11/face</text></svg>

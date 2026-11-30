@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000"><defs>
+  <linearGradient id="cases" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ecd0c7"/><stop offset="1" stop-color="#b58a80"/></linearGradient>
+  <linearGradient id="bands" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8e2a3d"/><stop offset=".5" stop-color="#d9546b"/><stop offset="1" stop-color="#8e2a3d"/></linearGradient>
+  <linearGradient id="fadeTs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".55" stop-color="#fff"/></linearGradient>
+  <linearGradient id="fadeBs" x1="0" y1="0" x2="0" y2="1"><stop offset=".45" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <mask id="mTs"><rect width="100%" height="100%" fill="url(#fadeTs)"/></mask>
+  <mask id="mBs"><rect width="100%" height="100%" fill="url(#fadeBs)"/></mask>
+  <linearGradient id="glasss" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs><g mask="url(#mTs)"><rect x="342" y="20" width="116" height="360" rx="30" fill="url(#bands)"/></g>
+<g mask="url(#mBs)"><rect x="342" y="620" width="116" height="360" rx="30" fill="url(#bands)"/></g>
+<rect x="508" y="410" width="46" height="86" rx="16" fill="#b58a80"/>
+<rect x="508" y="530" width="30" height="120" rx="12" fill="#b58a80"/>
+<rect x="330" y="290" width="190" height="420" rx="44" fill="url(#cases)"/>
+<rect x="338" y="296" width="30" height="408" rx="14" fill="#000" opacity=".82"/>
+<rect x="333" y="293" width="184" height="414" rx="42" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="2"/><text x="400" y="975" text-anchor="middle" font-family="-apple-system,'Segoe UI',Arial,sans-serif" font-size="24" font-weight="600" fill="#8a8f98" opacity=".85" letter-spacing="1.5">REPLACE: series11/side</text></svg>
